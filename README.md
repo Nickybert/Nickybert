@@ -20,7 +20,7 @@ My thesis compares **#EndSARS (Nigeria)** and **#ThisFlag (Zimbabwe)** through a
 
 ## 🌱 Projects
 
-- **Umuntu Empower** — founder. Bridging the African diaspora with events back home, political engagement, and remittances/funding for projects back home.
+- **umuntu** — founder. Bridging the African diaspora with events back home, political engagement, and remittances/funding for projects back home.
 - **nicholasanakwue.com** — my academic site (React, TypeScript, Tailwind), including the Thought Nuggets blog.
 
 ## 🎓 Teaching

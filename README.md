@@ -29,17 +29,18 @@ My thesis compares **#EndSARS (Nigeria)** and **#ThisFlag (Zimbabwe)** through a
 
 ## 🛠️ Software competencies
 
-- **JavaScript (TypeScript)** and **React** — built my academic site, nicholasanakwue.com
+- **JavaScript (TypeScript)** and **React** — built my academic site, nicholasanakwue.com, using these prog languages
 - **HTML**
 - **Advanced R** — network modelling (ERGMs, DyNAMs) and data visualisation
 - **High Performance Computing** — Apocrita HPC cluster (Slurm)
 - **Blender**
-- **Canva**
+- **Adobe Photoshop**
+- **Advanced Canva**
 
 ## 📫 Find me
 
 - 🌐 [nicholasanakwue.com](https://nicholasanakwue.com)
 - ✍️ [Thought Nuggets](https://nicholasanakwue.com/blog) — my blog
-- 📧 n.anakwue@qmul.ac.uk
+- 📧 n.c.anakwue@qmul.ac.uk
 - 🆔 ORCID: [0000-0002-3053-7541](https://orcid.org/0000-0002-3053-7541)
 - 𝕏 [@dikeanakwue](https://x.com/dikeanakwue)

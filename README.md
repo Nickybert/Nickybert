@@ -1,16 +1,17 @@
 # Hi, I'm Nicholas Anakwue 👋
+Welcome to my Github page!
 
-**PhD Candidate in Political Science, Queen Mary University of London** — ESRC LISS DTP-funded. I research digital politics and social movements, asking how protest movements build and mobilise collective political identity through digital platforms.
+**PhD Candidate in Political Science, Queen Mary University of London** | ESRC LISS DTP-funded. I research digital politics and social movements, asking how protest movements build and mobilise collective political identity through digital platforms.
 
-## 🔬 Current research
+## Current doctoral research
 
 My thesis compares **#EndSARS (Nigeria)** and **#ThisFlag (Zimbabwe)** through a Most Different Systems Design, combining:
 
-- Network analysis — Exponential Random Graph Models (ERGMs) and Dynamic Network Actor Models (DyNAMs) on Twitter/X data
+- Network analysis: Exponential Random Graph Models (ERGMs) and Dynamic Network Actor Models (DyNAMs) on Twitter/X data
 - 21 in-depth interviews across five actor strata, plus five months of fieldwork in Nigeria
 - A framework that extends connective action theory through Gerbaudo's *logic of collection*, showing how network architecture concentrates or distributes political agency
 
-## 📝 Publications
+## Publications
 
 - Anakwue, N. (2018). The African origins of Greek philosophy: Ancient Egypt in retrospect. *Phronimon*, 18, 167–180.
 - Anakwue, N. (2017). Nietzschean will to power and the politics of personalities in public diplomacy. *SocialScientia*, 2(3), 1–15.
@@ -18,12 +19,12 @@ My thesis compares **#EndSARS (Nigeria)** and **#ThisFlag (Zimbabwe)** through a
 - Anakwue, N. (under review). From Connection to Collection: Decentralised political identity and a digital reframing of Tilly's WUNC in the EndSARS movement. *Contention*.
 - Member, GRAND Consortium — Neal, Z. P. et al. and the GRAND Consortium (2026). Guidelines for Reporting About Network Data (GRAND).
 
-## 🌱 Projects
+## Projects
 
 - **umuntu** — founder. Bridging the African diaspora with events back home, political engagement, and remittances/funding for projects back home.
 - **nicholasanakwue.com** — my academic site (React, TypeScript, Tailwind), including the Thought Nuggets blog.
 
-## 🎓 Teaching
+## Teaching
 
 - Teaching Associate, QMUL — *Politics in Action, Global Histories* and *Comparative Politics*.
 
